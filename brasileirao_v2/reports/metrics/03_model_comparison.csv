@@ -1,0 +1,6 @@
+,Accuracy,F1 Macro
+Neural Network,0.4065,0.381
+SVM,0.4126,0.3681
+Naive Bayes,0.3963,0.364
+Random Forest,0.4289,0.3618
+KNN,0.3516,0.3518
